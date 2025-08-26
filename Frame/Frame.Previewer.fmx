@@ -1,0 +1,23 @@
+inherited PreviewerFrame: TPreviewerFrame
+  Size.Width = 657.000000000000000000
+  Size.Height = 445.000000000000000000
+  object ScrollBox: TFramedVertScrollBox
+    Align = Client
+    Size.Width = 657.000000000000000000
+    Size.Height = 445.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    Viewport.Width = 653.000000000000000000
+    Viewport.Height = 441.000000000000000000
+    object Grid: TGridLayout
+      Align = Top
+      ItemHeight = 64.000000000000000000
+      ItemWidth = 64.000000000000000000
+      Orientation = Horizontal
+      Size.Width = 653.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+    end
+  end
+end

@@ -1,0 +1,59 @@
+inherited FolderItemFrame: TFolderItemFrame
+  Size.Width = 391.000000000000000000
+  Size.Height = 50.000000000000000000
+  OnResize = FrameResize
+  object BackRectangle: TRectangle
+    Align = Contents
+    Fill.Color = claCornflowerblue
+    Size.Width = 391.000000000000000000
+    Size.Height = 50.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Kind = None
+    object CollapseLayout: TLayout
+      Align = Right
+      Position.X = 341.000000000000000000
+      TabOrder = 0
+      object Image: TImage
+        MultiResBitmap = <
+          item
+            Width = 66
+            Height = 66
+            PNG = {
+              89504E470D0A1A0A0000000D4948445200000042000000420806000000E35400
+              E8000000017352474200AECE1CE90000000467414D410000B18F0BFC61050000
+              007F49444154785EEDD3410AC3300C00419397F6677DA94925504087406F8554
+              33608C6C9F16BC0000000000E0ABBDF73B578D336580B38C8DD1235CC6C5B88B
+              505EF5E4FF89104408220411820841842042784284A3767EC5D768C468C468C4
+              68C468C468C468C468EE62E4595DCFD2638C8D70C900E323000000000090D6FA
+              00214523C849CA51E50000000049454E44AE426082}
+          end>
+        Align = Client
+        OnClick = ImageClick
+      end
+    end
+    object LabelLayout: TLayout
+      Align = Client
+      Size.Width = 341.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      object TitleLabel: TLabel
+        Align = Client
+        HitTest = True
+        Size.Width = 341.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        Text = 'TitleLabel'
+        OnClick = TitleLabelClick
+      end
+      object AmountLabel: TLabel
+        Align = Contents
+        Size.Width = 341.000000000000000000
+        Size.Height = 50.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.HorzAlign = Trailing
+        Text = 'AmountLabel'
+      end
+    end
+  end
+end

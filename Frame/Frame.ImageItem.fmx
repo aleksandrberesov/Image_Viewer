@@ -1,0 +1,63 @@
+inherited ImageItemFrame: TImageItemFrame
+  object BackRectangle: TRectangle
+    Align = Client
+    Fill.Kind = None
+    Size.Width = 320.000000000000000000
+    Size.Height = 240.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Color = claNull
+    OnClick = BackRectangleClick
+    object Grid: TGridPanelLayout
+      Align = Client
+      Size.Width = 320.000000000000000000
+      Size.Height = 240.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      ColumnCollection = <
+        item
+          Value = 100.000000000000000000
+        end>
+      ControlCollection = <
+        item
+          Column = 0
+          Control = ImageLayout
+          Row = 0
+        end
+        item
+          Column = 0
+          Control = TitleLabel
+          Row = 1
+        end>
+      RowCollection = <
+        item
+          Value = 79.617834394904460000
+        end
+        item
+          Value = 20.382165605095540000
+        end
+        item
+          SizeStyle = Auto
+        end>
+      object ImageLayout: TLayout
+        Align = Center
+        Size.Width = 150.000000000000000000
+        Size.Height = 150.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        OnPainting = ImageLayoutPainting
+      end
+      object TitleLabel: TLabel
+        Align = Client
+        Margins.Left = 5.000000000000000000
+        Margins.Top = 5.000000000000000000
+        Margins.Right = 5.000000000000000000
+        Margins.Bottom = 5.000000000000000000
+        Size.Width = 310.000000000000000000
+        Size.Height = 38.917190551757810000
+        Size.PlatformDefault = False
+        TextSettings.HorzAlign = Center
+        Text = 'TitleLabel'
+      end
+    end
+  end
+end

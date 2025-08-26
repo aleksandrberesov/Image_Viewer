@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899/12/30 00:00:00.000.235,=C:\AMSoft\ImageViewer\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.347,=C:\AMSoft\ImageViewer\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.034,=C:\AMSoft\ImageViewer\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.307,=C:\AMSoft\ImageViewer\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.787,=C:\AMSoft\ImageViewer\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.623,C:\AMSoft\ImageViewer\lib\Lib.ManagerThread.pas=</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.055,=C:\AMSoft\ImageViewer\Frame\Frame.BaseFrame.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.765,=C:\AMSoft\ImageViewer\lib\Lib.Graphics.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.641,=C:\AMSoft\ImageViewer\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.105,=C:\AMSoft\ImageViewer\lib\Ctrl.SelectManager.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.442,C:\AMSoft\ImageViewer\Frame\Frame.Previewer.fmx=C:\AMSoft\ImageViewer\Unit1.fmx</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.823,=C:\AMSoft\ImageViewer\Interface\Intf.Manager.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.505,C:\AMSoft\ImageViewer\Frame\Frame.DirectoriesTree.pas=C:\AMSoft\ImageViewer\Frame\Frame.DirecrotiesTree.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.859,C:\AMSoft\ImageViewer\Frame\Frame.FolderItem.fmx=C:\AMSoft\ImageViewer\Unit1.fmx</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.908,C:\AMSoft\ImageViewer\Form\Form.Main.pas=C:\Users\Theacher\Documents\Embarcadero\Studio\Projects\Unit7.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.505,C:\AMSoft\ImageViewer\Frame\Frame.DirectoriesTree.fmx=C:\AMSoft\ImageViewer\Frame\Frame.DirecrotiesTree.fmx</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.858,=C:\AMSoft\ImageViewer\Interface\Intf.SearchEngine.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.859,C:\AMSoft\ImageViewer\Frame\Frame.FolderItem.pas=C:\AMSoft\ImageViewer\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.933,=C:\AMSoft\ImageViewer\lib\Lib.ManagerThread.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.845,C:\AMSoft\ImageViewer\Frame\Frame.SelectedTab.fmx=C:\AMSoft\ImageViewer\Unit1.fmx</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.140,C:\AMSoft\ImageViewer\Frame\Frame.ImageItem.fmx=C:\AMSoft\ImageViewer\Unit1.fmx</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.980,C:\AMSoft\ImageViewer\Frame\Frame.DirecrotiesTree.pas=C:\AMSoft\ImageViewer\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.848,=C:\AMSoft\ImageViewer\lib\Lib.Win.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.908,C:\AMSoft\ImageViewer\Form\Form.Main.fmx=C:\Users\Theacher\Documents\Embarcadero\Studio\Projects\Unit7.fmx</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.546,=C:\AMSoft\ImageViewer\lib\Lib.FileSearchEngine.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.971,=C:\AMSoft\ImageViewer\lib\Lib.Types.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.093,=C:\AMSoft\ImageViewer\lib\Lib.Utils.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.709,C:\AMSoft\ImageViewer\ImageViewer.dproj=C:\Users\Theacher\Documents\Embarcadero\Studio\Projects\Project5.dproj</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.845,C:\AMSoft\ImageViewer\Frame\Frame.SelectedTab.pas=C:\AMSoft\ImageViewer\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.140,C:\AMSoft\ImageViewer\Frame\Frame.ImageItem.pas=C:\AMSoft\ImageViewer\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.044,C:\AMSoft\ImageViewer\lib\Lib.SearchEngine.pas=C:\AMSoft\ImageViewer\lib\Lib.FileSearchEngine.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.442,C:\AMSoft\ImageViewer\Frame\Frame.Previewer.pas=C:\AMSoft\ImageViewer\Unit1.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.900,=C:\AMSoft\ImageViewer\Interface\Intf.SelectManager.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.980,C:\AMSoft\ImageViewer\Frame\Frame.DirecrotiesTree.fmx=C:\AMSoft\ImageViewer\Unit1.fmx</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.945,=C:\Users\Theacher\Documents\Embarcadero\Studio\Projects\Unit7.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.776,=C:\AMSoft\ImageViewer\Interface\Intf.Container.pas</Transaction>
+    <Transaction>1899/12/30 00:00:00.000.696,C:\AMSoft\ImageViewer\Interface\Intf.Container.pas=</Transaction>
+  </Transactions>
+</BorlandProject>
