@@ -1,0 +1,11 @@
+#ignore all ouptput files
+**/dcu/
+*.dcu
+
+#ignore all binary files
+**/bin/
+**/bin/**
+
+#ignore all history files
+**/__history/
+**/_history/**
